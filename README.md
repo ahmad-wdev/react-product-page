@@ -10,4 +10,4 @@ A simple product page built with React + Vite as a learning project.
 
 ## Live demo
 
-()
+(https://react-product-page-sj.netlify.app/)
